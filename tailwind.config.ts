@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -56,6 +60,15 @@ export default {
           "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
+        },
+        env: {
+          good: "hsl(var(--env-good))",
+          moderate: "hsl(var(--env-moderate))",
+          unhealthy: "hsl(var(--env-unhealthy))",
+          hazardous: "hsl(var(--env-hazardous))",
+          "chart-line": "hsl(var(--env-chart-line))",
+          "chart-prediction": "hsl(var(--env-chart-prediction))",
+          "chart-area": "hsl(var(--env-chart-area))",
         },
       },
       borderRadius: {
