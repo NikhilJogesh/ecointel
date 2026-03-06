@@ -14,6 +14,7 @@ import PollutantBreakdown from "@/components/PollutantBreakdown";
 import TemperatureChart from "@/components/TemperatureChart";
 import HumidityWindPanel from "@/components/HumidityWindPanel";
 import AQIGauges from "@/components/AQIGauges";
+import AQIPredictionDashboard from "@/components/AQIPredictionDashboard";
 import EnvironmentalScorecard from "@/components/EnvironmentalScorecard";
 import DataExportButton from "@/components/DataExportButton";
 import LiveClock from "@/components/LiveClock";
@@ -143,6 +144,8 @@ const Index = () => {
                     onChange={setTimelineIndex}
                   />
                 </motion.div>
+
+                <AQIPredictionDashboard data={envData} />
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
                   <PollutantBreakdown data={envData} />
