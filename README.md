@@ -1,5 +1,9 @@
 # EcoIntel - Environmental Intelligence Dashboard 🌍
 
+Environmental dashboard that combines Open-Meteo weather and air quality data with a Python regression model for hourly PM2.5 forecasts.
+
+![EcoIntel interface running locally](preview.jpg)
+
 EcoIntel is a full-stack, real-time Environmental Intelligence Dashboard designed to track, visualize, and forecast air quality (PM2.5) and weather conditions across multiple major global cities. It leverages live data from the **Open-Meteo API** and incorporates a custom Machine Learning pipeline trained on real-world **Kaggle** datasets to predict future PM2.5 concentrations.
 
 ## 🚀 Features
