@@ -2,7 +2,7 @@
 
 Environmental dashboard that combines Open-Meteo weather and air quality data with a Python regression model for hourly PM2.5 forecasts.
 
-[Try the interactive example and watch the walkthrough](https://nikhiljogesh.vercel.app/#ecointel)
+[Watch the walkthrough](https://nikhiljogesh.vercel.app/#ecointel)
 
 ![EcoIntel interface running locally](preview.jpg)
 
