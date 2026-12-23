@@ -22,7 +22,6 @@ interface Props {
 }
 
 export default function AQIPredictionDashboard({ data }: Props) {
-  const now = new Date();
   const [selectedCityId, setSelectedCityId] = useState<string>("");
 
   useEffect(() => {
@@ -36,10 +35,11 @@ export default function AQIPredictionDashboard({ data }: Props) {
   // Extract the historical segment of the data up to "now"
   const historical = useMemo(() => {
     if (!activeData) return [];
+    const now = new Date();
     return activeData.airQuality
       .filter((p) => new Date(p.time) <= now)
       .slice(-24); // grab the last 24 hours matching the current logic
-  }, [activeData, now]);
+  }, [activeData]);
 
   // Build the request payload from the last 4 hours
   const currentData = useMemo(() => {
@@ -65,7 +65,13 @@ export default function AQIPredictionDashboard({ data }: Props) {
 
   // Prepare chart data format
   const chartData = useMemo(() => {
-    const combined: any[] = [];
+    type ChartPoint = {
+      time: string;
+      label: string;
+      historical: number | null;
+      predicted: number | null;
+    };
+    const combined: ChartPoint[] = [];
     
     // Push historical values
     historical.forEach((h) => {
